@@ -1,0 +1,9 @@
+{
+    "sigma": 0.05,
+    "class_1": ["neptune"],
+    "train_df_path": "datasets/NSL-KDD_train.csv",
+    "test_df_path": "datasets/NSL-KDD_test.csv",
+    "target_class_name": "attack",
+
+    "test_subset_to_predict": 2000
+}
